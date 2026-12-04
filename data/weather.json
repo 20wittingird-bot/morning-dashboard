@@ -1,9 +1,9 @@
 {
   "city": "東京都",
-  "date": "2026-11-30",
-  "temp_max": 13.5,
-  "temp_min": 4.0,
-  "weather_code": 1,
-  "weather_text": "晴れ",
+  "date": "2026-12-04",
+  "temp_max": 15.5,
+  "temp_min": 8.5,
+  "weather_code": 0,
+  "weather_text": "快晴",
   "precipitation_probability": 0
 }
